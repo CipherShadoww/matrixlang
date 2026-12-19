@@ -1,0 +1,2 @@
+// EXPECT: Expected a number, variable, matrix, transpose(...) or '(' but found '*'
+matrix A = * 2;

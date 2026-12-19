@@ -1,0 +1,8 @@
+// Rotate three points by 90 degrees counter-clockwise.
+// Each column of P is a point (x, y): (1,0), (0,1), (2,2)
+matrix R = [[0, -1], [1, 0]];
+matrix P = [[1, 0, 2], [0, 1, 2]];
+matrix Q = R * P;
+print(Q);
+// Rotating twice (180 degrees) negates every point
+print(R * R * P);

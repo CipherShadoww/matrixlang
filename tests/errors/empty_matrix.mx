@@ -1,0 +1,2 @@
+// EXPECT: Expected 'number' but found ']'
+matrix A = [[]];

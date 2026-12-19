@@ -1,0 +1,2 @@
+// EXPECT: Cannot transpose scalar
+print(transpose(3));

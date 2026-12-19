@@ -1,0 +1,5 @@
+// A scalar in a matrix variable is a 1x1 matrix
+matrix s = 5;
+s = s * 2;
+print(s);
+print(s * [[1, 2]]);

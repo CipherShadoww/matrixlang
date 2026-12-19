@@ -1,0 +1,9 @@
+// Re-assignment, scalars, unary minus, precedence and associativity
+matrix A = [[1, 2], [3, 4]];
+A = A * 2 - 1;          // A keeps its 2x2 shape
+print(A);
+matrix s = 10;          // a scalar stored in a matrix variable is a 1x1 matrix
+print(-s);
+print(2 + 3 * 4);       // * binds tighter than +   -> 14
+print(8 - 3 - 2);       // left-associative          -> 3
+print(-(A + A) / 2);

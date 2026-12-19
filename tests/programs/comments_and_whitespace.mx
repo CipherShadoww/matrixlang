@@ -1,0 +1,4 @@
+// Comments and whitespace anywhere
+matrix   A=[[1,2],[3,4]];   // trailing comment
+// a full-line comment
+print(   transpose( A )   );

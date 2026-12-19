@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatriXLang IDE</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MatriXLang IDE</h1>
+            <p>Matrix-focused Domain-Specific Language Compiler</p>
+            <p class="pipeline">MatriXLang source &rarr; Lexer &rarr; Parser (AST) &rarr; Semantic analysis &rarr; C++ &rarr; Emscripten &rarr; WebAssembly &rarr; runs in your browser</p>
+        </header>
+
+        <div class="main-content">
+            <div class="editor-section">
+                <div class="editor-header">
+                    <h2>Source Code</h2>
+                    <div class="button-group">
+                        <button id="runAllBtn" class="primary">Run All</button>
+                        <button id="parseBtn">Parse</button>
+                        <button id="generateBtn">Generate C++</button>
+                        <button id="compileBtn">Compile to WASM</button>
+                        <button id="runBtn">Run WASM</button>
+                    </div>
+                </div>
+                <div class="examples-section">
+                    <label for="exampleSelect">Load Example:</label>
+                    <select id="exampleSelect">
+                        <option value="">-- Select an example --</option>
+                        <optgroup label="Programs">
+                            <option value="basic_addition">Basic: Matrix Addition</option>
+                            <option value="scalar_multiplication">Basic: Scalar Multiplication</option>
+                            <option value="matrix_multiplication">Intermediate: Matrix Multiplication</option>
+                            <option value="transpose_operation">Intermediate: Transpose Operation</option>
+                            <option value="complex_expression">Advanced: Complex Expression</option>
+                            <option value="mixed_operations">Advanced: Mixed Operations</option>
+                            <option value="rotation">Advanced: 2D Rotation (negative numbers)</option>
+                        </optgroup>
+                        <optgroup label="Errors the compiler catches">
+                            <option value="error_mul_dims">Error: multiplication dimension mismatch</option>
+                            <option value="error_add_dims">Error: addition dimension mismatch</option>
+                            <option value="error_undefined">Error: undefined variables</option>
+                            <option value="error_syntax">Error: missing semicolon</option>
+                        </optgroup>
+                    </select>
+                    <button id="loadExampleBtn">Load</button>
+                </div>
+                <textarea id="source" spellcheck="false" placeholder="Enter MatriXLang code here...">matrix A = [[1,2],[3,4]];
+matrix B = [[2,0],[1,2]];
+matrix C = A * B + transpose(A);
+print(C);</textarea>
+                
+                <div class="panel output-panel">
+                    <h3>Program Output</h3>
+                    <pre id="outputView"></pre>
+                </div>
+            </div>
+
+            <div class="panels-section">
+                <div class="panel">
+                    <h3>Tokens</h3>
+                    <pre id="tokensView"></pre>
+                </div>
+
+                <div class="panel">
+                    <h3>AST</h3>
+                    <pre id="astView"></pre>
+                </div>
+
+                <div class="panel">
+                    <h3>Semantic Analysis</h3>
+                    <pre id="semanticView"></pre>
+                </div>
+
+                <div class="panel">
+                    <h3>Generated C++</h3>
+                    <pre id="cppView"></pre>
+                </div>
+
+                <div class="panel">
+                    <h3>WASM Status</h3>
+                    <pre id="wasmView"></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="ide.js"></script>
+</body>
+</html>
+

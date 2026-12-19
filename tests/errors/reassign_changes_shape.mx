@@ -1,0 +1,3 @@
+// EXPECT: Variable 'A' is 1x2, but expression is 2x1
+matrix A = [[1,2]];
+A = transpose(A);

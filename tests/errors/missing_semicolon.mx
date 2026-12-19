@@ -1,0 +1,3 @@
+// EXPECT: Expected ';' but found 'print'
+matrix A = [[1,2]]
+print(A);

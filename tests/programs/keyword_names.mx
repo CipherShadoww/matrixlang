@@ -1,0 +1,5 @@
+// Variable names that are C++ keywords or helper names are renamed in the generated C++
+matrix int = [[1]];
+matrix add = [[2]];
+matrix main = [[3]];
+print(int + add + main);

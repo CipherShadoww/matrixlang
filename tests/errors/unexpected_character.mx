@@ -1,0 +1,2 @@
+// EXPECT: Unexpected character: @
+matrix A = [[1,2]] @;

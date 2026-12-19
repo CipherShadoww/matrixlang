@@ -1,0 +1,4 @@
+// EXPECT: Dimension mismatch for addition. Left: 2x2, Right: 2x3
+matrix A = [[1,2],[3,4]];
+matrix B = [[1,2,3],[4,5,6]];
+matrix C = A + B;

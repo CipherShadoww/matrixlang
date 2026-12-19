@@ -1,0 +1,3 @@
+// EXPECT: Cannot divide scalar by matrix
+matrix A = [[1,2]];
+print(2 / A);
